@@ -1,13 +1,13 @@
 {
   "username": "Yash13606",
-  "generated_at": "2026-12-26T04:04:51Z",
+  "generated_at": "2026-12-27T03:47:40Z",
   "range": {
-    "start": "2025-12-21",
-    "end": "2026-12-26"
+    "start": "2025-12-28",
+    "end": "2026-12-27"
   },
-  "total_contributions": 2481,
+  "total_contributions": 2598,
   "active_days": 168,
-  "avg_per_active_day": 14.8,
+  "avg_per_active_day": 15.5,
   "current_streak": {
     "length": 6,
     "start": "2026-12-21",
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 819
+      "total": 936
     }
   ],
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 0
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 0
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0
-    },
     {
       "date": "2025-12-28",
       "count": 0
@@ -1543,7 +1515,7 @@
     },
     {
       "date": "2026-12-22",
-      "count": 96
+      "count": 98
     },
     {
       "date": "2026-12-23",
@@ -1559,7 +1531,11 @@
     },
     {
       "date": "2026-12-26",
-      "count": 26
+      "count": 141
+    },
+    {
+      "date": "2026-12-27",
+      "count": 0
     }
   ]
 }
